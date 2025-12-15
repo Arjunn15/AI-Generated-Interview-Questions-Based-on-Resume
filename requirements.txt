@@ -1,0 +1,8 @@
+streamlit
+google-genai
+pdfplumber
+spacy
+pandas
+matplotlib
+wordcloud
+python-dotenv
