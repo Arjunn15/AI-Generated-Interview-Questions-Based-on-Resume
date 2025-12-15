@@ -6,7 +6,7 @@ import os
 import json # Import for handling structured data (JSON)
 from dotenv import load_dotenv
 
-# 1. Load Environment Variables
+# 1. Loading Environment Variables
 load_dotenv()
 api_key = os.getenv("GOOGLE_API_KEY")
 
